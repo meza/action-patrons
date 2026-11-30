@@ -408,6 +408,8 @@ snapshots:
 
   json-with-bigint@3.5.10: {}
 
+  json-with-bigint@3.5.10: {}
+
   tunnel@0.0.6: {}
 
   undici@6.27.0: {}
